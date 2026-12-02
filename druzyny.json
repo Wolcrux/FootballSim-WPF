@@ -1,0 +1,1278 @@
+[
+  {
+    "Nazwa": "Real Madryt",
+    "Herb": "real.png",
+    "StylGry": 60,
+    "Trener": {
+      "Imie": "José",
+      "Nazwisko": "Mourinho",
+      "Wiek": 63,
+      "DoswiadczenieTrenerskieLat": 34,
+      "PreferowanyStylGry": "Pragmatyczny, zbalansowany – niski/średni blok i szybkie kontrataki",
+      "Kraj": "Portugalia"
+    },
+    "KolorDomowy": "Biały",
+    "KolorWyjazdowy": "Zielony",
+    "Zawodnicy": [
+      {
+        "Imie": "Kylian",
+        "Nazwisko": "Mbappé",
+        "OVR": 92,
+        "Pozycja": "Napastnik",
+        "Kraj": "Francja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "",
+        "Nazwisko": "Vinícius Jr",
+        "OVR": 87,
+        "Pozycja": "Napastnik",
+        "Kraj": "Brazylia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Yan",
+        "Nazwisko": "Diomande",
+        "OVR": 85,
+        "Pozycja": "Napastnik",
+        "Kraj": "Wybrzeże Kości Słoniowej",
+        "LepszaNoga": "Prawa",
+        "Wiek": 19
+      },
+      {
+        "Imie": "Arda",
+        "Nazwisko": "Güler",
+        "OVR": 87,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Turcja",
+        "LepszaNoga": "Lewa",
+        "Wiek": 21
+      },
+      {
+        "Imie": "Jude",
+        "Nazwisko": "Bellingham",
+        "OVR": 89,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Federico",
+        "Nazwisko": "Valverde",
+        "OVR": 88,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Urugwaj",
+        "LepszaNoga": "Prawa",
+        "Wiek": 28
+      },
+      {
+        "Imie": "Marc",
+        "Nazwisko": "Cucurella",
+        "OVR": 84,
+        "Pozycja": "Obrońca",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Lewa",
+        "Wiek": 28
+      },
+      {
+        "Imie": "Ibrahima",
+        "Nazwisko": "Konaté",
+        "OVR": 85,
+        "Pozycja": "Obrońca",
+        "Kraj": "Francja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Dean",
+        "Nazwisko": "Huijsen",
+        "OVR": 83,
+        "Pozycja": "Obrońca",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 21
+      },
+      {
+        "Imie": "Denzel",
+        "Nazwisko": "Dumfries",
+        "OVR": 83,
+        "Pozycja": "Obrońca",
+        "Kraj": "Holandia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 30
+      },
+      {
+        "Imie": "Thibaut",
+        "Nazwisko": "Courtois",
+        "OVR": 89,
+        "Pozycja": "Bramkarz",
+        "Kraj": "Belgia",
+        "LepszaNoga": "Lewa",
+        "Wiek": 34
+      }
+    ]
+  },
+  {
+    "Nazwa": "Barcelona",
+    "Herb": "barca.png",
+    "StylGry": 90,
+    "Trener": {
+      "Imie": "Hansi",
+      "Nazwisko": "Flick",
+      "Wiek": 61,
+      "DoswiadczenieTrenerskieLat": 20,
+      "PreferowanyStylGry": "Wysoki pressing i wysoka linia obrony, ofensywna gra pozycyjna",
+      "Kraj": "Niemcy"
+    },
+    "KolorDomowy": "Fioletowy",
+    "KolorWyjazdowy": "Żółty",
+    "Zawodnicy": [
+      {
+        "Imie": "Lamine",
+        "Nazwisko": "Yamal",
+        "OVR": 91,
+        "Pozycja": "Napastnik",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Lewa",
+        "Wiek": 19
+      },
+      {
+        "Imie": "Raphael",
+        "Nazwisko": "Raphinha",
+        "OVR": 91,
+        "Pozycja": "Napastnik",
+        "Kraj": "Brazylia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 29
+      },
+      {
+        "Imie": "Anthony",
+        "Nazwisko": "Gordon",
+        "OVR": 84,
+        "Pozycja": "Napastnik",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "Pedri",
+        "Nazwisko": "González",
+        "OVR": 90,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "",
+        "Nazwisko": "Rodri",
+        "OVR": 89,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 30
+      },
+      {
+        "Imie": "Fermín",
+        "Nazwisko": "López",
+        "OVR": 86,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Xavi",
+        "Nazwisko": "Espart",
+        "OVR": 83,
+        "Pozycja": "Obrońca",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 19
+      },
+      {
+        "Imie": "Pau",
+        "Nazwisko": "Cubarsí",
+        "OVR": 86,
+        "Pozycja": "Obrońca",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 19
+      },
+      {
+        "Imie": "Eric",
+        "Nazwisko": "García",
+        "OVR": 84,
+        "Pozycja": "Obrońca",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "Jules",
+        "Nazwisko": "Koundé",
+        "OVR": 82,
+        "Pozycja": "Obrońca",
+        "Kraj": "Francja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Joan",
+        "Nazwisko": "García",
+        "OVR": 86,
+        "Pozycja": "Bramkarz",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 25
+      }
+    ]
+  },
+  {
+    "Nazwa": "PSG",
+    "Herb": "psg.png",
+    "StylGry": 70,
+    "Trener": {
+      "Imie": "Luis",
+      "Nazwisko": "Enrique",
+      "Wiek": 56,
+      "DoswiadczenieTrenerskieLat": 18,
+      "PreferowanyStylGry": "Dominacja posiadaniem, intensywny pressing i płynne rotacje w ataku",
+      "Kraj": "Hiszpania"
+    },
+    "KolorDomowy": "Granatowy",
+    "KolorWyjazdowy": "Biały",
+    "Zawodnicy": [
+      {
+        "Imie": "Khvicha",
+        "Nazwisko": "Kvaratskhelia",
+        "OVR": 90,
+        "Pozycja": "Napastnik",
+        "Kraj": "Gruzja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "Désiré",
+        "Nazwisko": "Doué",
+        "OVR": 87,
+        "Pozycja": "Napastnik",
+        "Kraj": "Francja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 21
+      },
+      {
+        "Imie": "Ousmane",
+        "Nazwisko": "Dembélé",
+        "OVR": 88,
+        "Pozycja": "Napastnik",
+        "Kraj": "Francja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 29
+      },
+      {
+        "Imie": "",
+        "Nazwisko": "Vitinha",
+        "OVR": 89,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Portugalia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "João",
+        "Nazwisko": "Neves",
+        "OVR": 88,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Portugalia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 22
+      },
+      {
+        "Imie": "Fabián",
+        "Nazwisko": "Ruiz",
+        "OVR": 87,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Lewa",
+        "Wiek": 30
+      },
+      {
+        "Imie": "Nuno",
+        "Nazwisko": "Mendes",
+        "OVR": 87,
+        "Pozycja": "Obrońca",
+        "Kraj": "Portugalia",
+        "LepszaNoga": "Lewa",
+        "Wiek": 24
+      },
+      {
+        "Imie": "",
+        "Nazwisko": "Marquinhos",
+        "OVR": 86,
+        "Pozycja": "Obrońca",
+        "Kraj": "Brazylia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 32
+      },
+      {
+        "Imie": "Willian",
+        "Nazwisko": "Pacho",
+        "OVR": 85,
+        "Pozycja": "Obrońca",
+        "Kraj": "Ekwador",
+        "LepszaNoga": "Lewa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "Achraf",
+        "Nazwisko": "Hakimi",
+        "OVR": 87,
+        "Pozycja": "Obrońca",
+        "Kraj": "Maroko",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Matvey",
+        "Nazwisko": "Safonov",
+        "OVR": 82,
+        "Pozycja": "Bramkarz",
+        "Kraj": "Rosja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      }
+    ]
+  },
+  {
+    "Nazwa": "Bayern Monachium",
+    "Herb": "bayern.png",
+    "StylGry": 80,
+    "Trener": {
+      "Imie": "Vincent",
+      "Nazwisko": "Kompany",
+      "Wiek": 40,
+      "DoswiadczenieTrenerskieLat": 7,
+      "PreferowanyStylGry": "Ofensywny pressing, wysoka linia i dominacja posiadaniem",
+      "Kraj": "Belgia"
+    },
+    "KolorDomowy": "Czerwony",
+    "KolorWyjazdowy": "Czarny",
+    "Zawodnicy": [
+      {
+        "Imie": "Harry",
+        "Nazwisko": "Kane",
+        "OVR": 91,
+        "Pozycja": "Napastnik",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 33
+      },
+      {
+        "Imie": "Michael",
+        "Nazwisko": "Olise",
+        "OVR": 90,
+        "Pozycja": "Napastnik",
+        "Kraj": "Francja",
+        "LepszaNoga": "Lewa",
+        "Wiek": 24
+      },
+      {
+        "Imie": "Luis",
+        "Nazwisko": "Díaz",
+        "OVR": 87,
+        "Pozycja": "Napastnik",
+        "Kraj": "Kolumbia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 29
+      },
+      {
+        "Imie": "Jamal",
+        "Nazwisko": "Musiala",
+        "OVR": 87,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Niemcy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Joshua",
+        "Nazwisko": "Kimmich",
+        "OVR": 88,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Niemcy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 31
+      },
+      {
+        "Imie": "Aleksandar",
+        "Nazwisko": "Pavlovic",
+        "OVR": 85,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Niemcy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 22
+      },
+      {
+        "Imie": "Alphonso",
+        "Nazwisko": "Davies",
+        "OVR": 83,
+        "Pozycja": "Obrońca",
+        "Kraj": "Kanada",
+        "LepszaNoga": "Lewa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "Dayot",
+        "Nazwisko": "Upamecano",
+        "OVR": 87,
+        "Pozycja": "Obrońca",
+        "Kraj": "Francja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 28
+      },
+      {
+        "Imie": "Jonathan",
+        "Nazwisko": "Tah",
+        "OVR": 88,
+        "Pozycja": "Obrońca",
+        "Kraj": "Niemcy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 30
+      },
+      {
+        "Imie": "Josip",
+        "Nazwisko": "Stanišić",
+        "OVR": 83,
+        "Pozycja": "Obrońca",
+        "Kraj": "Chorwacja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Manuel",
+        "Nazwisko": "Neuer",
+        "OVR": 83,
+        "Pozycja": "Bramkarz",
+        "Kraj": "Niemcy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 40
+      }
+    ]
+  },
+  {
+    "Nazwa": "Manchester City",
+    "Herb": "man_city.png",
+    "StylGry": 40,
+    "Trener": {
+      "Imie": "Enzo",
+      "Nazwisko": "Maresca",
+      "Wiek": 46,
+      "DoswiadczenieTrenerskieLat": 6,
+      "PreferowanyStylGry": "Gra pozycyjna, budowanie od tyłu i kontrola przestrzeni",
+      "Kraj": "Włochy"
+    },
+    "KolorDomowy": "Niebieski",
+    "KolorWyjazdowy": "Różowy",
+    "Zawodnicy": [
+      {
+        "Imie": "Erling",
+        "Nazwisko": "Haaland",
+        "OVR": 91,
+        "Pozycja": "Napastnik",
+        "Kraj": "Norwegia",
+        "LepszaNoga": "Lewa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Antoine",
+        "Nazwisko": "Semenyo",
+        "OVR": 86,
+        "Pozycja": "Napastnik",
+        "Kraj": "Ghana",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Jérémy",
+        "Nazwisko": "Doku",
+        "OVR": 85,
+        "Pozycja": "Napastnik",
+        "Kraj": "Belgia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 24
+      },
+      {
+        "Imie": "Rayan",
+        "Nazwisko": "Cherki",
+        "OVR": 87,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Francja",
+        "LepszaNoga": "Lewa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Enzo",
+        "Nazwisko": "Fernández",
+        "OVR": 85,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Argentyna",
+        "LepszaNoga": "Prawa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "Elliot",
+        "Nazwisko": "Anderson",
+        "OVR": 86,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Joško",
+        "Nazwisko": "Gvardiol",
+        "OVR": 85,
+        "Pozycja": "Obrońca",
+        "Kraj": "Chorwacja",
+        "LepszaNoga": "Lewa",
+        "Wiek": 24
+      },
+      {
+        "Imie": "Rúben",
+        "Nazwisko": "Dias",
+        "OVR": 87,
+        "Pozycja": "Obrońca",
+        "Kraj": "Portugalia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 29
+      },
+      {
+        "Imie": "Marc",
+        "Nazwisko": "Guéhi",
+        "OVR": 86,
+        "Pozycja": "Obrońca",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Nico",
+        "Nazwisko": "O'Reilly",
+        "OVR": 85,
+        "Pozycja": "Obrońca",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Lewa",
+        "Wiek": 21
+      },
+      {
+        "Imie": "Gianluigi",
+        "Nazwisko": "Donnarumma",
+        "OVR": 88,
+        "Pozycja": "Bramkarz",
+        "Kraj": "Włochy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      }
+    ]
+  },
+  {
+    "Nazwa": "AS Roma",
+    "Herb": "roma.png",
+    "StylGry": 70,
+    "Trener": {
+      "Imie": "Gian Piero",
+      "Nazwisko": "Gasperini",
+      "Wiek": 68,
+      "DoswiadczenieTrenerskieLat": 33,
+      "PreferowanyStylGry": "Agresywny pressing indywidualny i intensywna gra do przodu (3-4-3)",
+      "Kraj": "Włochy"
+    },
+    "KolorDomowy": "Brązowy",
+    "KolorWyjazdowy": "Biały",
+    "Zawodnicy": [
+      {
+        "Imie": "Donyell",
+        "Nazwisko": "Malen",
+        "OVR": 87,
+        "Pozycja": "Napastnik",
+        "Kraj": "Holandia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Matías",
+        "Nazwisko": "Soulé",
+        "OVR": 82,
+        "Pozycja": "Napastnik",
+        "Kraj": "Argentyna",
+        "LepszaNoga": "Lewa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Paulo",
+        "Nazwisko": "Dybala",
+        "OVR": 86,
+        "Pozycja": "Napastnik",
+        "Kraj": "Argentyna",
+        "LepszaNoga": "Lewa",
+        "Wiek": 32
+      },
+      {
+        "Imie": "",
+        "Nazwisko": "Wesley",
+        "OVR": 82,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Brazylia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Niccolò",
+        "Nazwisko": "Pisilli",
+        "OVR": 77,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Włochy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 22
+      },
+      {
+        "Imie": "Marten",
+        "Nazwisko": "de Roon",
+        "OVR": 80,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Holandia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 35
+      },
+      {
+        "Imie": "Emanuele",
+        "Nazwisko": "Lulli",
+        "OVR": 75,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Włochy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 19
+      },
+      {
+        "Imie": "Gianluca",
+        "Nazwisko": "Mancini",
+        "OVR": 83,
+        "Pozycja": "Obrońca",
+        "Kraj": "Włochy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 30
+      },
+      {
+        "Imie": "Evan",
+        "Nazwisko": "Ndicka",
+        "OVR": 84,
+        "Pozycja": "Obrońca",
+        "Kraj": "Wybrzeże Kości Słoniowej",
+        "LepszaNoga": "Lewa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Leonardo",
+        "Nazwisko": "Balerdi",
+        "OVR": 79,
+        "Pozycja": "Obrońca",
+        "Kraj": "Argentyna",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Mile",
+        "Nazwisko": "Svilar",
+        "OVR": 85,
+        "Pozycja": "Bramkarz",
+        "Kraj": "Serbia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      }
+    ]
+  },
+  {
+    "Nazwa": "Tottenham",
+    "Herb": "spurs.png",
+    "StylGry": 60,
+    "Trener": {
+      "Imie": "Roberto",
+      "Nazwisko": "De Zerbi",
+      "Wiek": 47,
+      "DoswiadczenieTrenerskieLat": 13,
+      "PreferowanyStylGry": "Gra pozycyjna z budowaniem od własnej bramki i przyciąganiem pressingu rywala",
+      "Kraj": "Włochy"
+    },
+    "KolorDomowy": "Biały",
+    "KolorWyjazdowy": "Czarny",
+    "Zawodnicy": [
+      {
+        "Imie": "Dominic",
+        "Nazwisko": "Solanke",
+        "OVR": 81,
+        "Pozycja": "Napastnik",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 29
+      },
+      {
+        "Imie": "Omar",
+        "Nazwisko": "Marmoush",
+        "OVR": 83,
+        "Pozycja": "Napastnik",
+        "Kraj": "Egipt",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Mohammed",
+        "Nazwisko": "Kudus",
+        "OVR": 81,
+        "Pozycja": "Napastnik",
+        "Kraj": "Ghana",
+        "LepszaNoga": "Lewa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "James",
+        "Nazwisko": "Maddison",
+        "OVR": 82,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 29
+      },
+      {
+        "Imie": "Sandro",
+        "Nazwisko": "Tonali",
+        "OVR": 84,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Włochy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Mateus",
+        "Nazwisko": "Fernandes",
+        "OVR": 80,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Portugalia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 22
+      },
+      {
+        "Imie": "Micky",
+        "Nazwisko": "van de Ven",
+        "OVR": 85,
+        "Pozycja": "Obrońca",
+        "Kraj": "Holandia",
+        "LepszaNoga": "Lewa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "Marcos",
+        "Nazwisko": "Senesi",
+        "OVR": 80,
+        "Pozycja": "Obrońca",
+        "Kraj": "Argentyna",
+        "LepszaNoga": "Prawa",
+        "Wiek": 29
+      },
+      {
+        "Imie": "Jan Paul",
+        "Nazwisko": "van Hecke",
+        "OVR": 83,
+        "Pozycja": "Obrońca",
+        "Kraj": "Holandia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Pedro",
+        "Nazwisko": "Porro",
+        "OVR": 84,
+        "Pozycja": "Obrońca",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Antonín",
+        "Nazwisko": "Kinský",
+        "OVR": 77,
+        "Pozycja": "Bramkarz",
+        "Kraj": "Czechy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      }
+    ]
+  },
+  {
+    "Nazwa": "Como",
+    "Herb": "como.png",
+    "StylGry": 70,
+    "Trener": {
+      "Imie": "Cesc",
+      "Nazwisko": "Fàbregas",
+      "Wiek": 39,
+      "DoswiadczenieTrenerskieLat": 3,
+      "PreferowanyStylGry": "Ofensywna gra pozycyjna z rotacjami i wysokim pressingiem (3-4-3)",
+      "Kraj": "Hiszpania"
+    },
+    "KolorDomowy": "Niebieski",
+    "KolorWyjazdowy": "Biały",
+    "Zawodnicy": [
+      {
+        "Imie": "Anastasios",
+        "Nazwisko": "Douvikas",
+        "OVR": 81,
+        "Pozycja": "Napastnik",
+        "Kraj": "Grecja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Martin",
+        "Nazwisko": "Baturina",
+        "OVR": 83,
+        "Pozycja": "Napastnik",
+        "Kraj": "Chorwacja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Nico",
+        "Nazwisko": "Paz",
+        "OVR": 87,
+        "Pozycja": "Napastnik",
+        "Kraj": "Argentyna",
+        "LepszaNoga": "Lewa",
+        "Wiek": 22
+      },
+      {
+        "Imie": "Máximo",
+        "Nazwisko": "Perrone",
+        "OVR": 81,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Argentyna",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Lucas",
+        "Nazwisko": "Da Cunha",
+        "OVR": 84,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Francja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "Alvaro",
+        "Nazwisko": "Milla",
+        "OVR": 79,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Hrvoje",
+        "Nazwisko": "Smolčić",
+        "OVR": 77,
+        "Pozycja": "Obrońca",
+        "Kraj": "Chorwacja",
+        "LepszaNoga": "Lewa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Trevoh",
+        "Nazwisko": "Chalobah",
+        "OVR": 80,
+        "Pozycja": "Obrońca",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Jacobo",
+        "Nazwisko": "Ramón",
+        "OVR": 81,
+        "Pozycja": "Obrońca",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 20
+      },
+      {
+        "Imie": "Yan",
+        "Nazwisko": "Couto",
+        "OVR": 79,
+        "Pozycja": "Obrońca",
+        "Kraj": "Brazylia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 24
+      },
+      {
+        "Imie": "Jean",
+        "Nazwisko": "Butez",
+        "OVR": 79,
+        "Pozycja": "Bramkarz",
+        "Kraj": "Francja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 31
+      }
+    ]
+  },
+  {
+    "Nazwa": "Motor Lublin",
+    "Herb": "motor.png",
+    "StylGry": 60,
+    "Trener": {
+      "Imie": "Mariusz",
+      "Nazwisko": "Misiura",
+      "Wiek": 45,
+      "DoswiadczenieTrenerskieLat": 8,
+      "PreferowanyStylGry": "Zbalansowany – kompaktowa obrona i szybkie przejścia",
+      "Kraj": "Polska"
+    },
+    "KolorDomowy": "Żółty",
+    "KolorWyjazdowy": "Niebieski",
+    "Zawodnicy": [
+      {
+        "Imie": "Karol",
+        "Nazwisko": "Czubak",
+        "OVR": 77,
+        "Pozycja": "Napastnik",
+        "Kraj": "Polska",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Mbaye",
+        "Nazwisko": "Ndiaye",
+        "OVR": 78,
+        "Pozycja": "Napastnik",
+        "Kraj": "Senegal",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Makan",
+        "Nazwisko": "Aïko",
+        "OVR": 73,
+        "Pozycja": "Napastnik",
+        "Kraj": "Francja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "Yacine",
+        "Nazwisko": "Bourhane",
+        "OVR": 72,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Komory",
+        "LepszaNoga": "Prawa",
+        "Wiek": 28
+      },
+      {
+        "Imie": "Christopher",
+        "Nazwisko": "Simon",
+        "OVR": 73,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Senegal",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "",
+        "Nazwisko": "Lopes",
+        "OVR": 74,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Portugalia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 30
+      },
+      {
+        "Imie": "Kamil",
+        "Nazwisko": "Lukoszek",
+        "OVR": 70,
+        "Pozycja": "Obrońca",
+        "Kraj": "Polska",
+        "LepszaNoga": "Prawa",
+        "Wiek": 24
+      },
+      {
+        "Imie": "Marek",
+        "Nazwisko": "Bartoš",
+        "OVR": 74,
+        "Pozycja": "Obrońca",
+        "Kraj": "Słowacja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 29
+      },
+      {
+        "Imie": "Bartosz",
+        "Nazwisko": "Bereszyński",
+        "OVR": 75,
+        "Pozycja": "Obrońca",
+        "Kraj": "Polska",
+        "LepszaNoga": "Prawa",
+        "Wiek": 34
+      },
+      {
+        "Imie": "Filip",
+        "Nazwisko": "Luberecki",
+        "OVR": 73,
+        "Pozycja": "Obrońca",
+        "Kraj": "Polska",
+        "LepszaNoga": "Lewa",
+        "Wiek": 21
+      },
+      {
+        "Imie": "Mihai",
+        "Nazwisko": "Popa",
+        "OVR": 75,
+        "Pozycja": "Bramkarz",
+        "Kraj": "Rumunia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 25
+      }
+    ]
+  },
+  {
+    "Nazwa": "Korona Kielce",
+    "Herb": "korona.png",
+    "StylGry": 40,
+    "Trener": {
+      "Imie": "Robert",
+      "Nazwisko": "Kolendowicz",
+      "Wiek": 46,
+      "DoswiadczenieTrenerskieLat": 7,
+      "PreferowanyStylGry": "Aktywny pressing i gra przez środek pola (4-3-3)",
+      "Kraj": "Polska"
+    },
+    "KolorDomowy": "Zielony",
+    "KolorWyjazdowy": "Żółty",
+    "Zawodnicy": [
+      {
+        "Imie": "Mariusz",
+        "Nazwisko": "Stępiński",
+        "OVR": 75,
+        "Pozycja": "Napastnik",
+        "Kraj": "Polska",
+        "LepszaNoga": "Prawa",
+        "Wiek": 31
+      },
+      {
+        "Imie": "Camilo",
+        "Nazwisko": "Mena",
+        "OVR": 72,
+        "Pozycja": "Napastnik",
+        "Kraj": "Kolumbia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 24
+      },
+      {
+        "Imie": "Michael",
+        "Nazwisko": "Ameyaw",
+        "OVR": 72,
+        "Pozycja": "Napastnik",
+        "Kraj": "Polska",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Patrik",
+        "Nazwisko": "Hellebrand",
+        "OVR": 72,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Czechy",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Kamil",
+        "Nazwisko": "Jakubczyk",
+        "OVR": 75,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Polska",
+        "LepszaNoga": "Prawa",
+        "Wiek": 22
+      },
+      {
+        "Imie": "Dawid",
+        "Nazwisko": "Błanik",
+        "OVR": 73,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Polska",
+        "LepszaNoga": "Prawa",
+        "Wiek": 29
+      },
+      {
+        "Imie": "Wiktor",
+        "Nazwisko": "Długosz",
+        "OVR": 71,
+        "Pozycja": "Obrońca",
+        "Kraj": "Polska",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Slobodan",
+        "Nazwisko": "Rubezić",
+        "OVR": 76,
+        "Pozycja": "Obrońca",
+        "Kraj": "Czarnogóra",
+        "LepszaNoga": "Prawa",
+        "Wiek": 26
+      },
+      {
+        "Imie": "Ariel",
+        "Nazwisko": "Mosór",
+        "OVR": 77,
+        "Pozycja": "Obrońca",
+        "Kraj": "Polska",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      },
+      {
+        "Imie": "Marcel",
+        "Nazwisko": "Pięczek",
+        "OVR": 73,
+        "Pozycja": "Obrońca",
+        "Kraj": "Polska",
+        "LepszaNoga": "Lewa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "Xavier",
+        "Nazwisko": "Dziekoński",
+        "OVR": 74,
+        "Pozycja": "Bramkarz",
+        "Kraj": "Polska",
+        "LepszaNoga": "Prawa",
+        "Wiek": 23
+      }
+    ]
+  },
+  {
+    "Nazwa": "Arsenal",
+    "Herb": "arsenal.png",
+    "StylGry": 30,
+    "Trener": {
+      "Imie": "Mikel",
+      "Nazwisko": "Arteta",
+      "Wiek": 44,
+      "DoswiadczenieTrenerskieLat": 10,
+      "PreferowanyStylGry": "Gra pozycyjna z intensywnym pressingiem i silnymi stałymi fragmentami",
+      "Kraj": "Hiszpania"
+    },
+    "KolorDomowy": "Czerwony",
+    "KolorWyjazdowy": "Żółty",
+    "Zawodnicy": [
+      {
+        "Imie": "Kai",
+        "Nazwisko": "Havertz",
+        "OVR": 84,
+        "Pozycja": "Napastnik",
+        "Kraj": "Niemcy",
+        "LepszaNoga": "Lewa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Bukayo",
+        "Nazwisko": "Saka",
+        "OVR": 86,
+        "Pozycja": "Napastnik",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Lewa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "Eberechi",
+        "Nazwisko": "Eze",
+        "OVR": 83,
+        "Pozycja": "Napastnik",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 28
+      },
+      {
+        "Imie": "Martin",
+        "Nazwisko": "Ødegaard",
+        "OVR": 86,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Norwegia",
+        "LepszaNoga": "Lewa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Declan",
+        "Nazwisko": "Rice",
+        "OVR": 88,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Anglia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 27
+      },
+      {
+        "Imie": "Bruno",
+        "Nazwisko": "Guimarães",
+        "OVR": 86,
+        "Pozycja": "Pomocnik",
+        "Kraj": "Brazylia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 28
+      },
+      {
+        "Imie": "Riccardo",
+        "Nazwisko": "Calafiori",
+        "OVR": 86,
+        "Pozycja": "Obrońca",
+        "Kraj": "Włochy",
+        "LepszaNoga": "Lewa",
+        "Wiek": 24
+      },
+      {
+        "Imie": "William",
+        "Nazwisko": "Saliba",
+        "OVR": 90,
+        "Pozycja": "Obrońca",
+        "Kraj": "Francja",
+        "LepszaNoga": "Prawa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "",
+        "Nazwisko": "Gabriel",
+        "OVR": 90,
+        "Pozycja": "Obrońca",
+        "Kraj": "Brazylia",
+        "LepszaNoga": "Lewa",
+        "Wiek": 28
+      },
+      {
+        "Imie": "Jurrien",
+        "Nazwisko": "Timber",
+        "OVR": 84,
+        "Pozycja": "Obrońca",
+        "Kraj": "Holandia",
+        "LepszaNoga": "Prawa",
+        "Wiek": 25
+      },
+      {
+        "Imie": "David",
+        "Nazwisko": "Raya",
+        "OVR": 89,
+        "Pozycja": "Bramkarz",
+        "Kraj": "Hiszpania",
+        "LepszaNoga": "Prawa",
+        "Wiek": 31
+      }
+    ]
+  }
+]
