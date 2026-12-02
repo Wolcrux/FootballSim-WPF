@@ -1,0 +1,116 @@
+﻿<Window x:Class="Football_sim.OknoPrzedmeczowe"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="FOOTBALL SIM 19 - Taktyka i Składy" Height="820" Width="1080"
+        WindowStartupLocation="CenterScreen" Background="#F8FAFC">
+    <Window.Resources>
+        <!-- Szablon wiersza zawodnika z kolorową odznaką pozycji -->
+        <DataTemplate x:Key="ZawodnikItemTemplate">
+            <Grid Margin="2,3" HorizontalAlignment="Stretch">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="52"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <Border Grid.Column="0" Background="{Binding KolorPozycjiHex}" CornerRadius="4" Padding="4,2" Margin="0,0,8,0">
+                    <TextBlock Text="{Binding SkrotPozycji}" Foreground="White" FontFamily="Segoe UI Black" FontSize="11" HorizontalAlignment="Center"/>
+                </Border>
+                <TextBlock Grid.Column="1" Text="{Binding PelnaNazwa}" FontFamily="Segoe UI Semibold" FontSize="14" Foreground="#111827" VerticalAlignment="Center"/>
+                <Border Grid.Column="2" Background="#F1F5F9" CornerRadius="4" Padding="8,2" Margin="8,0,0,0">
+                    <TextBlock Text="{Binding OVR}" FontFamily="Segoe UI Black" FontSize="13" Foreground="#0033CC"/>
+                </Border>
+            </Grid>
+        </DataTemplate>
+    </Window.Resources>
+
+    <Grid ClipToBounds="True">
+        <!-- TŁO FIFA 19 -->
+        <Canvas IsHitTestVisible="False">
+            <Polygon Points="0,0 260,0 100,820 0,820" Fill="#00D2D3" Opacity="0.09"/>
+            <Polygon Points="860,0 1080,0 1080,820 720,820" Fill="#FF007F" Opacity="0.08"/>
+        </Canvas>
+
+        <Grid Margin="25">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="24"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- NAGŁÓWEK GOSPODARZA (UKOŚNE WIELOKĄTY W KOLORZE DRUŻYNY) -->
+            <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,0,0,12">
+                <Grid Height="68" ClipToBounds="True">
+                    <Polygon x:Name="headerGosp1" Points="0,0 100,0 88,100 0,100" Stretch="Fill" Fill="#0033CC"/>
+                    <Polygon x:Name="headerGosp2" Points="0,0 92,0 82,100 0,100" Stretch="Fill" Fill="#0033CC" Opacity="0.35"/>
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="14,0,20,0">
+                        <Image x:Name="imgHerbGosp" Width="50" Height="50" Margin="0,0,12,0" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                        <TextBlock x:Name="txtNazwaGosp" Text="Gospodarz" FontFamily="Segoe UI Black" FontStyle="Italic" FontSize="22" Foreground="White" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Grid>
+                <TextBlock x:Name="txtTrenerGosp" Text="Trener:" Foreground="#0033CC" TextDecorations="Underline" Cursor="Hand" FontFamily="Segoe UI Black" FontSize="13" Margin="5,6,0,0" MouseLeftButtonDown="TxtTrenerGosp_Click"/>
+            </StackPanel>
+
+            <!-- NAGŁÓWEK GOŚCIA (LUSTRZANE ODBICIE) -->
+            <StackPanel Grid.Row="0" Grid.Column="2" Margin="0,0,0,12">
+                <Grid Height="68" ClipToBounds="True">
+                    <Polygon x:Name="headerGosc1" Points="0,0 100,0 100,100 12,100" Stretch="Fill" Fill="#FF007F"/>
+                    <Polygon x:Name="headerGosc2" Points="8,0 100,0 100,100 18,100" Stretch="Fill" Fill="#FF007F" Opacity="0.35"/>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="20,0,14,0">
+                        <TextBlock x:Name="txtNazwaGosc" Text="Gość" FontFamily="Segoe UI Black" FontStyle="Italic" FontSize="22" Foreground="White" VerticalAlignment="Center" Margin="0,0,12,0"/>
+                        <Image x:Name="imgHerbGosc" Width="50" Height="50" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                    </StackPanel>
+                </Grid>
+                <TextBlock x:Name="txtTrenerGosc" Text="Trener:" Foreground="#0033CC" TextDecorations="Underline" Cursor="Hand" FontFamily="Segoe UI Black" FontSize="13" HorizontalAlignment="Right" Margin="0,6,5,0" MouseLeftButtonDown="TxtTrenerGosc_Click"/>
+            </StackPanel>
+
+            <!-- LISTY SKŁADÓW Z KOLOROWYMI POZYCJAMI -->
+            <Border Grid.Row="1" Grid.Column="0" Background="White" CornerRadius="10" Padding="6" BorderBrush="#E2E8F0" BorderThickness="1">
+                <ListBox x:Name="listSkladGosp" BorderThickness="0" HorizontalContentAlignment="Stretch" ItemTemplate="{StaticResource ZawodnikItemTemplate}" SelectionChanged="ListSkladGosp_SelectionChanged"/>
+            </Border>
+            <Border Grid.Row="1" Grid.Column="2" Background="White" CornerRadius="10" Padding="6" BorderBrush="#E2E8F0" BorderThickness="1">
+                <ListBox x:Name="listSkladGosc" BorderThickness="0" HorizontalContentAlignment="Stretch" ItemTemplate="{StaticResource ZawodnikItemTemplate}" SelectionChanged="ListSkladGosc_SelectionChanged"/>
+            </Border>
+
+            <!-- SZCZEGÓŁY ZAWODNIKA -->
+            <Border Grid.Row="2" Grid.Column="0" Background="#EFF6FF" BorderBrush="#00D2D3" BorderThickness="1.5" CornerRadius="8" Padding="10" Margin="0,10">
+                <TextBlock x:Name="txtSzczegolyGosp" Text="Kliknij zawodnika lub trenera, aby zobaczyć kartę..." Foreground="#0033CC" FontWeight="SemiBold" TextWrapping="Wrap" MinHeight="34"/>
+            </Border>
+            <Border Grid.Row="2" Grid.Column="2" Background="#FDF2F8" BorderBrush="#FF007F" BorderThickness="1.5" CornerRadius="8" Padding="10" Margin="0,10">
+                <TextBlock x:Name="txtSzczegolyGosc" Text="Kliknij zawodnika lub trenera, aby zobaczyć kartę..." Foreground="#9D174D" FontWeight="SemiBold" TextWrapping="Wrap" MinHeight="34"/>
+            </Border>
+
+            <!-- SUWAKI STYLU I FORMY -->
+            <Border Grid.Row="3" Grid.Column="0" Background="White" CornerRadius="10" Padding="14" BorderBrush="#E2E8F0" BorderThickness="1">
+                <StackPanel>
+                    <TextBlock x:Name="txtStylGosp" Text="Styl gry (0-Def / 100-Ofe): 50" FontFamily="Segoe UI Black" FontSize="12" Foreground="#111827"/>
+                    <Slider x:Name="sliderStylGosp" Minimum="0" Maximum="100" Value="50" IsSnapToTickEnabled="True" TickFrequency="1" Margin="0,4,0,10" ValueChanged="SliderStylGosp_ValueChanged"/>
+                    <TextBlock x:Name="txtFormaGosp" Text="Forma (-10 do +10): 0" FontFamily="Segoe UI Black" FontSize="12" Foreground="#0033CC"/>
+                    <Slider x:Name="sliderFormaGosp" Minimum="-10" Maximum="10" Value="0" IsSnapToTickEnabled="True" TickFrequency="1" Margin="0,4,0,0" ValueChanged="SliderFormaGosp_ValueChanged"/>
+                </StackPanel>
+            </Border>
+
+            <Border Grid.Row="3" Grid.Column="2" Background="White" CornerRadius="10" Padding="14" BorderBrush="#E2E8F0" BorderThickness="1">
+                <StackPanel>
+                    <TextBlock x:Name="txtStylGosc" Text="Styl gry (0-Def / 100-Ofe): 50" FontFamily="Segoe UI Black" FontSize="12" Foreground="#111827"/>
+                    <Slider x:Name="sliderStylGosc" Minimum="0" Maximum="100" Value="50" IsSnapToTickEnabled="True" TickFrequency="1" Margin="0,4,0,10" ValueChanged="SliderStylGosc_ValueChanged"/>
+                    <TextBlock x:Name="txtFormaGosc" Text="Forma (-10 do +10): 0" FontFamily="Segoe UI Black" FontSize="12" Foreground="#FF007F"/>
+                    <Slider x:Name="sliderFormaGosc" Minimum="-10" Maximum="10" Value="0" IsSnapToTickEnabled="True" TickFrequency="1" Margin="0,4,0,0" ValueChanged="SliderFormaGosc_ValueChanged"/>
+                </StackPanel>
+            </Border>
+
+            <!-- PRZYCISKI (POWRÓT + SORTUJ + START) -->
+            <StackPanel Grid.Row="4" Grid.ColumnSpan="3" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,18,0,0">
+                <Button Content="◀  POWRÓT" Width="150" Height="48" Margin="0,0,16,0" Style="{StaticResource FifaSecondaryButton}" Click="BtnPowrot_Click"/>
+                <Button x:Name="btnSortuj" Content="SORTUJ A-Z" Width="190" Height="48" Margin="0,0,16,0" Style="{StaticResource FifaSecondaryButton}" Click="BtnSortuj_Click"/>
+                <Button Content="ROZPOCZNIJ MECZ  ⚽" Width="260" Height="48" Style="{StaticResource FifaPrimaryButton}" Click="BtnRozpocznij_Click"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
