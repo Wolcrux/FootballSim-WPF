@@ -1,7 +1,7 @@
 ﻿<Window x:Class="Football_sim.OknoMeczu"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="FOOTBALL SIM 19 - Mecz Live" Height="740" Width="1080"
+        Title="FOOTBALL SIM - Mecz Live" Height="740" Width="1080"
         WindowStartupLocation="CenterScreen" Background="#F8FAFC">
     <Grid ClipToBounds="True">
         <Canvas IsHitTestVisible="False">
@@ -39,7 +39,12 @@
                         <Polygon x:Name="headerGosp1" Points="0,0 100,0 88,100 0,100" Stretch="Fill" Fill="#0033CC"/>
                         <Polygon x:Name="headerGosp2" Points="0,0 92,0 82,100 0,100" Stretch="Fill" Fill="#0033CC" Opacity="0.35"/>
                         <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="12,0,16,0">
-                            <Image x:Name="imgHerbGosp" Width="48" Height="48" Margin="0,0,10,0" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                            <Border Background="White" CornerRadius="10" Padding="4" Width="50" Height="50" Margin="0,0,10,0" VerticalAlignment="Center">
+                                <Border.Effect>
+                                    <DropShadowEffect Color="Black" BlurRadius="8" ShadowDepth="1" Opacity="0.25"/>
+                                </Border.Effect>
+                                <Image x:Name="imgHerbGosp" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                            </Border>
                             <TextBlock x:Name="txtNazwaGosp" Text="Gospodarz" FontFamily="Segoe UI Black" FontStyle="Italic" FontSize="20" Foreground="White" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Grid>
@@ -58,7 +63,12 @@
                         <Polygon x:Name="headerGosc2" Points="8,0 100,0 100,100 18,100" Stretch="Fill" Fill="#FF007F" Opacity="0.35"/>
                         <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="16,0,12,0">
                             <TextBlock x:Name="txtNazwaGosc" Text="Gość" FontFamily="Segoe UI Black" FontStyle="Italic" FontSize="20" Foreground="White" VerticalAlignment="Center" Margin="0,0,10,0"/>
-                            <Image x:Name="imgHerbGosc" Width="48" Height="48" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                            <Border Background="White" CornerRadius="10" Padding="4" Width="50" Height="50" VerticalAlignment="Center">
+                                <Border.Effect>
+                                    <DropShadowEffect Color="Black" BlurRadius="8" ShadowDepth="1" Opacity="0.25"/>
+                                </Border.Effect>
+                                <Image x:Name="imgHerbGosc" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                            </Border>
                         </StackPanel>
                     </Grid>
                 </Grid>
@@ -75,9 +85,10 @@
                 <ListBox x:Name="listWydarzeniaGosc" BorderThickness="0" FontFamily="Segoe UI Semibold" FontSize="13"/>
             </Border>
 
-            <!-- PRZYCISKI (POWRÓT znika po starcie) -->
+            <!-- PRZYCISKI (POWRÓT znika po starcie, ZAPISZ RAPORT pojawia się po 90') -->
             <StackPanel Grid.Row="3" Grid.ColumnSpan="3" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,18,0,0">
                 <Button x:Name="btnPowrot" Content="◀  POWRÓT" Width="160" Height="52" Margin="0,0,16,0" Style="{StaticResource FifaSecondaryButton}" Click="BtnPowrot_Click"/>
+                <Button x:Name="btnZapiszRaport" Content="💾  ZAPISZ RAPORT (JSON)" Width="240" Height="52" Margin="0,0,16,0" Style="{StaticResource FifaSecondaryButton}" Visibility="Collapsed" Click="BtnZapiszRaport_Click"/>
                 <Button x:Name="btnStart" Content="ROZPOCZNIJ MECZ  ▶" Width="280" Height="52" Style="{StaticResource FifaPrimaryButton}" Click="BtnStart_Click"/>
             </StackPanel>
         </Grid>

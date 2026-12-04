@@ -43,14 +43,14 @@ namespace Football_sim
         [JsonIgnore]
         public string PelnaNazwa => string.IsNullOrWhiteSpace(Imie) ? Nazwisko : $"{Imie} {Nazwisko}";
 
-        // Paleta o wysokim kontraście, bezpieczna dla osób z daltonizmem
+        // Kolory odznak pozycji w interfejsie
         [JsonIgnore]
         public string KolorPozycjiHex => Pozycja switch
         {
-            "Napastnik" => "#1D4ED8", // Mocny niebieski
-            "Pomocnik" => "#0F766E",  // Ciemny morski/turkus
-            "Obrońca" => "#B45309",   // Ciemny bursztyn/złoto
-            "Bramkarz" => "#1E293B",  // Ciemny grafit (nie zlewa się z niebieskim)
+            "Napastnik" => "#1D4ED8",
+            "Pomocnik" => "#0F766E",
+            "Obrońca" => "#B45309",
+            "Bramkarz" => "#1E293B",
             _ => "#64748B"
         };
 
@@ -65,6 +65,7 @@ namespace Football_sim
             return $"{SkrotPozycji} | {PelnaNazwa} | OVR: {OVR}";
         }
 
+        // Dynamiczna zmiana OVR na podstawie formy dnia
         public void ZaktualizujForme(int wartoscFormy)
         {
             double maxSkok = (100.0 - BazowyOVR) / 4.0;
@@ -73,6 +74,7 @@ namespace Football_sim
             OVR = Math.Clamp(BazowyOVR + zmiana, 1, 99);
         }
 
+        // Sortowanie wg pozycji, OVR oraz nazwiska
         public int CompareTo(Zawodnik other)
         {
             if (other == null) return 1;

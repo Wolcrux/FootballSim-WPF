@@ -34,14 +34,16 @@ namespace Football_sim
         public Trener Trener { get; set; }
         public string KolorDomowy { get; set; }
         public string KolorWyjazdowy { get; set; }
-        public string Herb { get; set; } // np. "real.png" pod WPF
+        public string Herb { get; set; }
         public List<Zawodnik> Zawodnicy { get; set; } = new List<Zawodnik>();
 
+        // Średnie statystyki drużyny i formacji
         public double aOVR => Zawodnicy.Any() ? Zawodnicy.Average(z => z.OVR) : 0;
         public double aATK => Zawodnicy.Any(z => z.Pozycja == "Napastnik") ? Zawodnicy.Where(z => z.Pozycja == "Napastnik").Average(z => z.OVR) : 0;
         public double aPOM => Zawodnicy.Any(z => z.Pozycja == "Pomocnik") ? Zawodnicy.Where(z => z.Pozycja == "Pomocnik").Average(z => z.OVR) : 0;
         public double aOBR => Zawodnicy.Any(z => z.Pozycja == "Obrońca" || z.Pozycja == "Bramkarz") ? Zawodnicy.Where(z => z.Pozycja == "Obrońca" || z.Pozycja == "Bramkarz").Average(z => z.OVR) : 0;
 
+        // Głęboka kopia drużyny i składów
         public object Clone()
         {
             Druzyna kopia = (Druzyna)this.MemberwiseClone();
@@ -64,6 +66,7 @@ namespace Football_sim
             return kopia;
         }
 
+        // Wykrywanie kolizji kolorów strojów
         public bool Equals(Druzyna other)
         {
             if (other == null) return false;

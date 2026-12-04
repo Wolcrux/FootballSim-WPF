@@ -22,6 +22,7 @@ namespace Football_sim
             OdswiezWidok();
         }
 
+        // Odczyt bazy drużyn z pliku JSON
         private void WczytajDaneZJson()
         {
             try
@@ -42,6 +43,7 @@ namespace Football_sim
             }
         }
 
+        // Sortowanie listy klubów (A-Z lub wg średniej siły)
         private void SortujDruzyny()
         {
             if (_sortowanieOvr)
@@ -69,6 +71,7 @@ namespace Football_sim
             OdswiezWidok();
         }
 
+        // Wyliczanie oceny gwiazdkowej drużyny
         private string GenerujGwiazdki(Druzyna d)
         {
             double ovr = (d.aATK + d.aPOM + d.aOBR) / 3.0;
@@ -109,6 +112,7 @@ namespace Football_sim
                 if (_indeksGosp == _indeksGosc)
                     throw new NiedozwolonyMeczException("Nie możesz wybrać dwóch takich samych drużyn!");
 
+                // Kopia składów przed przejściem do taktyki
                 Druzyna klonGosp = (Druzyna)_bazaDruzyn[_indeksGosp].Clone();
                 Druzyna klonGosc = (Druzyna)_bazaDruzyn[_indeksGosc].Clone();
 

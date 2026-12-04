@@ -1,7 +1,7 @@
 ﻿<Window x:Class="Football_sim.OknoPrzedmeczowe"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="FOOTBALL SIM 19 - Taktyka i Składy" Height="820" Width="1080"
+       Title="FOOTBALL SIM - Taktyka i Składy" Height="820" Width="1080"
         WindowStartupLocation="CenterScreen" Background="#F8FAFC">
     <Window.Resources>
         <!-- Szablon wiersza zawodnika z kolorową odznaką pozycji -->
@@ -24,7 +24,7 @@
     </Window.Resources>
 
     <Grid ClipToBounds="True">
-        <!-- TŁO FIFA 19 -->
+        <!-- TŁO -->
         <Canvas IsHitTestVisible="False">
             <Polygon Points="0,0 260,0 100,820 0,820" Fill="#00D2D3" Opacity="0.09"/>
             <Polygon Points="860,0 1080,0 1080,820 720,820" Fill="#FF007F" Opacity="0.08"/>
@@ -50,7 +50,12 @@
                     <Polygon x:Name="headerGosp1" Points="0,0 100,0 88,100 0,100" Stretch="Fill" Fill="#0033CC"/>
                     <Polygon x:Name="headerGosp2" Points="0,0 92,0 82,100 0,100" Stretch="Fill" Fill="#0033CC" Opacity="0.35"/>
                     <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="14,0,20,0">
-                        <Image x:Name="imgHerbGosp" Width="50" Height="50" Margin="0,0,12,0" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                        <Border Background="White" CornerRadius="10" Padding="4" Width="54" Height="54" Margin="0,0,12,0" VerticalAlignment="Center">
+                            <Border.Effect>
+                                <DropShadowEffect Color="Black" BlurRadius="8" ShadowDepth="1" Opacity="0.25"/>
+                            </Border.Effect>
+                            <Image x:Name="imgHerbGosp" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                        </Border>
                         <TextBlock x:Name="txtNazwaGosp" Text="Gospodarz" FontFamily="Segoe UI Black" FontStyle="Italic" FontSize="22" Foreground="White" VerticalAlignment="Center"/>
                     </StackPanel>
                 </Grid>
@@ -64,7 +69,12 @@
                     <Polygon x:Name="headerGosc2" Points="8,0 100,0 100,100 18,100" Stretch="Fill" Fill="#FF007F" Opacity="0.35"/>
                     <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="20,0,14,0">
                         <TextBlock x:Name="txtNazwaGosc" Text="Gość" FontFamily="Segoe UI Black" FontStyle="Italic" FontSize="22" Foreground="White" VerticalAlignment="Center" Margin="0,0,12,0"/>
-                        <Image x:Name="imgHerbGosc" Width="50" Height="50" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                        <Border Background="White" CornerRadius="10" Padding="4" Width="54" Height="54" VerticalAlignment="Center">
+                            <Border.Effect>
+                                <DropShadowEffect Color="Black" BlurRadius="8" ShadowDepth="1" Opacity="0.25"/>
+                            </Border.Effect>
+                            <Image x:Name="imgHerbGosc" Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality"/>
+                        </Border>
                     </StackPanel>
                 </Grid>
                 <TextBlock x:Name="txtTrenerGosc" Text="Trener:" Foreground="#0033CC" TextDecorations="Underline" Cursor="Hand" FontFamily="Segoe UI Black" FontSize="13" HorizontalAlignment="Right" Margin="0,6,5,0" MouseLeftButtonDown="TxtTrenerGosc_Click"/>
@@ -109,7 +119,7 @@
             <StackPanel Grid.Row="4" Grid.ColumnSpan="3" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,18,0,0">
                 <Button Content="◀  POWRÓT" Width="150" Height="48" Margin="0,0,16,0" Style="{StaticResource FifaSecondaryButton}" Click="BtnPowrot_Click"/>
                 <Button x:Name="btnSortuj" Content="SORTUJ A-Z" Width="190" Height="48" Margin="0,0,16,0" Style="{StaticResource FifaSecondaryButton}" Click="BtnSortuj_Click"/>
-                <Button Content="ROZPOCZNIJ MECZ  ⚽" Width="260" Height="48" Style="{StaticResource FifaPrimaryButton}" Click="BtnRozpocznij_Click"/>
+                <Button Content="PRZEJDŹ DO SYMULACJI ⚽" Width="260" Height="48" Style="{StaticResource FifaPrimaryButton}" Click="BtnRozpocznij_Click"/>
             </StackPanel>
         </Grid>
     </Grid>

@@ -7,6 +7,7 @@ namespace Football_sim
 {
     public static class UiHelper
     {
+        // Ładowanie herbu z folderu Herby
         public static ImageSource? ZaladujHerb(string? nazwaPliku)
         {
             if (string.IsNullOrWhiteSpace(nazwaPliku)) return null;
@@ -29,6 +30,7 @@ namespace Football_sim
             }
         }
 
+        // Mapowanie nazwy koloru na pędzel WPF
         public static Brush ZamienTekstNaKolor(string? nazwa)
         {
             if (string.IsNullOrWhiteSpace(nazwa)) return new SolidColorBrush(Color.FromRgb(100, 116, 139));
@@ -49,6 +51,7 @@ namespace Football_sim
             };
         }
 
+        // Dobór kontrastowego koloru tekstu na tle barw drużyny
         public static Brush KolorTekstuNaTle(string? nazwaKoloru)
         {
             if (string.IsNullOrWhiteSpace(nazwaKoloru)) return Brushes.White;

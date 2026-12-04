@@ -22,6 +22,7 @@ namespace Football_sim
             txtTrenerGosp.Text = _gosp.Trener != null ? $"Trener: {_gosp.Trener.Imie} {_gosp.Trener.Nazwisko}" : "Brak trenera";
             txtTrenerGosc.Text = _gosc.Trener != null ? $"Trener: {_gosc.Trener.Imie} {_gosc.Trener.Nazwisko}" : "Brak trenera";
 
+            // Obsługa kolizji kolorów strojów i ładowanie herbów
             string kolGosp = _gosp.KolorDomowy;
             string kolGosc = _gosp.Equals(_gosc) ? _gosc.KolorWyjazdowy : _gosc.KolorDomowy;
 
@@ -47,6 +48,7 @@ namespace Football_sim
             OdswiezListy();
         }
 
+        // Sortowanie i odświeżanie list składów
         private void OdswiezListy()
         {
             if (_sortowanieAZ)
@@ -74,6 +76,7 @@ namespace Football_sim
             OdswiezListy();
         }
 
+        // Podgląd kart zawodników i trenerów
         private void ListSkladGosp_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
             if (listSkladGosp.SelectedItem is Zawodnik z)
@@ -98,6 +101,7 @@ namespace Football_sim
                 txtSzczegolyGosc.Text = _gosc.Trener.PobierzSzczegoly();
         }
 
+        // Zmiana taktyki i formy na żywo
         private void SliderStylGosp_ValueChanged(object sender, RoutedPropertyChangedEventArgs<double> e)
         {
             if (!_czyZaladowano) return;

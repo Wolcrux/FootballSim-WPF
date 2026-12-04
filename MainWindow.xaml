@@ -1,10 +1,10 @@
 ﻿<Window x:Class="Football_sim.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="FOOTBALL SIM 19 - Wybór Drużyn" Height="580" Width="1020"
+        Title="FOOTBALL SIM - Wybór drużyn" Height="580" Width="1020"
         WindowStartupLocation="CenterScreen" Background="#F8FAFC">
     <Grid ClipToBounds="True">
-        <!-- TŁO FIFA 19 -->
+        <!-- TŁO -->
         <Canvas IsHitTestVisible="False">
             <Polygon Points="0,0 320,0 140,580 0,580" Fill="#00D2D3" Opacity="0.12"/>
             <Polygon Points="780,0 1020,0 1020,580 640,580" Fill="#FF007F" Opacity="0.10"/>
@@ -26,7 +26,7 @@
 
             <!-- TYTUŁ -->
             <StackPanel Grid.Row="0" Grid.ColumnSpan="3" HorizontalAlignment="Center" Margin="0,0,0,18">
-                <TextBlock Text="KICK OFF // WYBIERZ DRUŻYNY" FontFamily="Segoe UI Black" FontStyle="Italic" FontSize="30" Foreground="#111827">
+                <TextBlock Text="WYBIERZ DRUŻYNY" FontFamily="Segoe UI Black" FontStyle="Italic" FontSize="30" Foreground="#111827">
                     <TextBlock.RenderTransform>
                         <SkewTransform AngleX="-10"/>
                     </TextBlock.RenderTransform>
